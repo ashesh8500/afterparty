@@ -1,0 +1,7 @@
+project_id = "afterparty"
+
+[functions.livekit-token]
+verify_jwt = false
+
+[functions.notify]
+verify_jwt = false
